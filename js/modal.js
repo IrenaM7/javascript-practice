@@ -1,0 +1,16 @@
+console.log("JavaScript");
+const username = "Iryna";
+const age = 50;
+const inbool = false;
+console.log(username);
+console.log(age);
+console.log(inbool);
+const kurtka = "Denium Jaket";
+const cena = 350;
+let kolwo = 20;
+kolwo = kolwo - 3;
+kolwo = kolwo + 8;
+kolwo = kolwo - 5;
+const result = kolwo * cena;
+console.log(kolwo);
+console.log(result);
